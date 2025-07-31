@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vaishnavi Bramhankar | UI/UX Portfolio</title>
+  <style>
+    :root {
+      --purple-light: #e0bbff;
+      --purple-dark: #9f7aea;
+      --white: #ffffff;
+      --black: #1a1a1a;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: var(--white);
+      color: var(--black);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--purple-dark);
+      padding: 1rem 2rem;
+      color: var(--white);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header nav a {
+      color: var(--white);
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 5rem 2rem;
+      background: linear-gradient(135deg, var(--purple-light), var(--white));
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      color: var(--purple-dark);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-top: 1rem;
+      color: #333;
+    }
+
+    section {
+      padding: 4rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      color: var(--purple-dark);
+      margin-bottom: 2rem;
+    }
+
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: var(--purple-light);
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 0.5rem;
+      color: var(--black);
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background-color: var(--purple-dark);
+      color: var(--white);
+    }
+
+    .contact a {
+      color: var(--purple-dark);
+      text-decoration: none;
+      display: block;
+      margin: 0.5rem 0;
+    }
+
+    .nav-link {
+      cursor: pointer;
+    }
+
+    @media (max-width: 600px) {
+      header nav {
+        margin-top: 1rem;
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div><strong>Vaishnavi</strong></div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Vaishnavi Bramhankar</h1>
+    <p>UI/UX Designer & Full Stack Web Developer | Crafting modern, minimal, and user-centered experiences</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">UI/UX Design (Figma)</div>
+      <div class="card">Wireframes & Prototypes</div>
+      <div class="card">HTML, CSS, JS</div>
+      <div class="card">React & Node.js</div>
+      <div class="card">C Programming</div>
+      <div class="card">C++ Programming</div>
+      <div class="card">GitHub & Version Control</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>UI/UX Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>SystemX-CRM</h3>
+        <p>Designed with Figma</p>
+        <a href="https://github.com/Vaishnavi14-html/SystemX-CRM" target="_blank">View on GitHub</a>
+      </div>
+      <div class="card">
+        <h3>Real-estate-management-system</h3>
+        <p>UX-Focused Admin Panel</p>
+        <a href="https://github.com/Vaishnavi14-html/Real-estate-management-system" target="_blank">View on GitHub</a>
+      </div>
+      <div class="card">
+        <h3>Metapherine</h3>
+        <p>Sleek, responsive, aesthetic</p>
+        <a href="https://github.com/Vaishnavi14-html/Metapherine" target="_blank">View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact" style="text-align: center">
+      <a href="mailto:vaishnavijb2020@gmail.com">📧 vaishnavijb2020@gmail.com</a>
+      <a href="tel:+918421023450">📱 +91 8421023450</a>
+      <a href="https://www.linkedin.com/in/Vaishnavi Bramhankar">🔗 LinkedIn</a>
+      <a href="https://github.com/Vaishnavi14-html">💻 GitHub</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Vaishnavi Bramhankar </p>
+  </footer>
+</body>
+</html>
