@@ -1,185 +1,154 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vaishnavi Bramhankar | UI/UX Portfolio</title>
-  <style>
-    :root {
-      --purple-light: #e0bbff;
-      --purple-dark: #9f7aea;
-      --white: #ffffff;
-      --black: #1a1a1a;
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Segoe UI', sans-serif;
-    }
-
-    body {
-      background-color: var(--white);
-      color: var(--black);
-      line-height: 1.6;
-    }
-
-    header {
-      background: var(--purple-dark);
-      padding: 1rem 2rem;
-      color: var(--white);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-    }
-
-    header nav a {
-      color: var(--white);
-      text-decoration: none;
-      margin: 0 15px;
-      font-weight: bold;
-    }
-
-    .hero {
-      text-align: center;
-      padding: 5rem 2rem;
-      background: linear-gradient(135deg, var(--purple-light), var(--white));
-    }
-
-    .hero h1 {
-      font-size: 3rem;
-      color: var(--purple-dark);
-    }
-
-    .hero p {
-      font-size: 1.2rem;
-      margin-top: 1rem;
-      color: #333;
-    }
-
-    section {
-      padding: 4rem 2rem;
-      max-width: 1000px;
-      margin: auto;
-    }
-
-    h2 {
-      text-align: center;
-      color: var(--purple-dark);
-      margin-bottom: 2rem;
-    }
-
-    .skills, .projects {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 2rem;
-    }
-
-    .card {
-      background: var(--purple-light);
-      padding: 1.5rem;
-      border-radius: 12px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-    }
-
-    .card a {
-      display: inline-block;
-      margin-top: 0.5rem;
-      color: var(--black);
-      text-decoration: underline;
-    }
-
-    footer {
-      text-align: center;
-      padding: 2rem;
-      background-color: var(--purple-dark);
-      color: var(--white);
-    }
-
-    .contact a {
-      color: var(--purple-dark);
-      text-decoration: none;
-      display: block;
-      margin: 0.5rem 0;
-    }
-
-    .nav-link {
-      cursor: pointer;
-    }
-
-    @media (max-width: 600px) {
-      header nav {
-        margin-top: 1rem;
-        width: 100%;
-        text-align: center;
-      }
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Vaishnavi Bramhankar — MCA student specializing in Cloud Computing, software development, and quality engineering.">
+  <title>Vaishnavi Bramhankar | Developer Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <div><strong>Vaishnavi</strong></div>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <section class="hero" id="home">
-    <h1>Vaishnavi Bramhankar</h1>
-    <p>UI/UX Designer & Full Stack Web Developer | Crafting modern, minimal, and user-centered experiences</p>
-  </section>
-
-  <section id="skills">
-    <h2>Skills</h2>
-    <div class="skills">
-      <div class="card">UI/UX Design (Figma)</div>
-      <div class="card">Wireframes & Prototypes</div>
-      <div class="card">HTML, CSS, JS</div>
-      <div class="card">React & Node.js</div>
-      <div class="card">C Programming</div>
-      <div class="card">C++ Programming</div>
-      <div class="card">GitHub & Version Control</div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <h2>UI/UX Projects</h2>
-    <div class="projects">
-      <div class="card">
-        <h3>SystemX-CRM</h3>
-        <p>Designed with Figma</p>
-        <a href="https://github.com/Vaishnavi14-html/SystemX-CRM" target="_blank">View on GitHub</a>
-      </div>
-      <div class="card">
-        <h3>Real-estate-management-system</h3>
-        <p>UX-Focused Admin Panel</p>
-        <a href="https://github.com/Vaishnavi14-html/Real-estate-management-system" target="_blank">View on GitHub</a>
-      </div>
-      <div class="card">
-        <h3>Metapherine</h3>
-        <p>Sleek, responsive, aesthetic</p>
-        <a href="https://github.com/Vaishnavi14-html/Metapherine" target="_blank">View on GitHub</a>
+  <nav class="navbar navbar-expand-lg fixed-top portfolio-nav">
+    <div class="container">
+      <a class="navbar-brand" href="#home">VB<span>.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item"><a class="btn btn-nav" href="https://github.com/Vaishnavi14-html" target="_blank" rel="noopener noreferrer">GitHub <i class="fa-brands fa-github ms-1"></i></a></li>
+        </ul>
       </div>
     </div>
-  </section>
+  </nav>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <div class="contact" style="text-align: center">
-      <a href="mailto:vaishnavijb2020@gmail.com">📧 vaishnavijb2020@gmail.com</a>
-      <a href="tel:+918421023450">📱 +91 8421023450</a>
-      <a href="https://www.linkedin.com/in/Vaishnavi Bramhankar">🔗 LinkedIn</a>
-      <a href="https://github.com/Vaishnavi14-html">💻 GitHub</a>
+  <main>
+    <section class="hero-section" id="home">
+      <div class="container">
+        <div class="row align-items-center min-vh-100 py-5">
+          <div class="col-lg-8">
+            <p class="eyebrow"><span></span> MCA · CLOUD COMPUTING</p>
+            <h1>Hi, I'm <span>Vaishnavi</span> Bramhankar.</h1>
+            <h2 class="hero-subtitle">Building practical software, cloud and quality engineering solutions.</h2>
+            <p class="hero-copy">I am an MCA student specializing in Cloud Computing, interested in backend development, cloud infrastructure, automation, and reliable software systems.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a class="btn btn-primary-custom" href="#projects">Explore projects <i class="fa-solid fa-arrow-right ms-2"></i></a>
+              <a class="btn btn-outline-custom" href="#contact">Get in touch</a>
+            </div>
+            <div class="hero-meta mt-5">
+              <span><i class="fa-brands fa-python"></i> Python</span>
+              <span><i class="fa-brands fa-aws"></i> AWS</span>
+              <span><i class="fa-brands fa-react"></i> React</span>
+              <span><i class="fa-solid fa-vial"></i> Test Automation</span>
+            </div>
+          </div>
+          <div class="col-lg-4 d-none d-lg-flex justify-content-center">
+            <div class="hero-mark" aria-hidden="true">
+              <div class="mark-ring"></div><div class="mark-core">VB</div>
+              <span class="floating-tag tag-one">Cloud</span>
+              <span class="floating-tag tag-two">Code</span>
+              <span class="floating-tag tag-three">Quality</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">01 / ABOUT</p>
+          <h2>Curious about how systems work — and how to make them better.</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <p class="about-copy">My academic and project work spans web development, database-backed applications, cloud computing practicals, and software testing. I enjoy taking a project from its interface and data model through to its backend logic and validation.</p>
+            <p class="about-copy">I am currently strengthening my foundations in Python, Java, AWS, DevOps practices, and automated testing while building projects that demonstrate practical engineering skills.</p>
+          </div>
+          <div class="col-lg-5">
+            <div class="about-facts">
+              <div><strong>MCA</strong><span>Cloud Computing specialization</span></div>
+              <div><strong>Build</strong><span>Backend & full-stack projects</span></div>
+              <div><strong>Improve</strong><span>Cloud, automation & reliability</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">02 / SKILLS</p>
+          <h2>Tools and technologies I work with.</h2>
+        </div>
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-3"><div class="skill-card"><i class="fa-solid fa-code"></i><h3>Programming</h3><p>Python · Java · C · C++ · SQL</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="skill-card"><i class="fa-solid fa-globe"></i><h3>Web Development</h3><p>HTML · CSS · JavaScript · Bootstrap · React · Node.js</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="skill-card"><i class="fa-brands fa-aws"></i><h3>Cloud & DevOps</h3><p>AWS · Docker · Git · GitHub Actions</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="skill-card"><i class="fa-solid fa-vial-circle-check"></i><h3>Quality Engineering</h3><p>Playwright · API testing · pytest</p></div></div>
+        </div>
+        <p class="skill-note">Skills reflect learning and project experience at different levels; not every technology represents production-level expertise.</p>
+      </div>
+    </section>
+
+    <section class="section-space" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">03 / SELECTED WORK</p>
+          <h2>Projects built to learn, solve and improve.</h2>
+          <p>Explore the repositories for implementation details, setup instructions and current project status.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-index">01</div><h3>NEXUS</h3><p>Cloud reliability and FinOps platform with cost analysis, forecasting and SLO evaluation.</p><div class="tech-tags"><span>Python</span><span>FastAPI</span><span>Docker</span></div><a href="https://github.com/Vaishnavi14-html/nexus-cloud-reliability" target="_blank" rel="noopener noreferrer">View repository <i class="fa-solid fa-arrow-up-right-from-square"></i></a></article></div>
+          <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-index">02</div><h3>SentinelQA</h3><p>Playwright UI and API automation with deterministic test data and CI reporting.</p><div class="tech-tags"><span>Playwright</span><span>JavaScript</span><span>Node.js</span></div><a href="https://github.com/Vaishnavi14-html/sentinelqa" target="_blank" rel="noopener noreferrer">View repository <i class="fa-solid fa-arrow-up-right-from-square"></i></a></article></div>
+          <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-index">03</div><h3>OpsPilot</h3><p>Incident intelligence API for structured log correlation and explainable triage.</p><div class="tech-tags"><span>Python</span><span>FastAPI</span><span>pytest</span></div><a href="https://github.com/Vaishnavi14-html/opspilot-incident-intelligence" target="_blank" rel="noopener noreferrer">View repository <i class="fa-solid fa-arrow-up-right-from-square"></i></a></article></div>
+          <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-index">04</div><h3>Real Estate Management</h3><p>Property listing, enquiry and buyer wishlist backend with Django REST Framework.</p><div class="tech-tags"><span>Python</span><span>Django</span><span>SQLite</span></div><a href="https://github.com/Vaishnavi14-html/Real-estate-management-system" target="_blank" rel="noopener noreferrer">View repository <i class="fa-solid fa-arrow-up-right-from-square"></i></a></article></div>
+          <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-index">05</div><h3>SystemX CRM</h3><p>Lead pipeline application with a React interface, Express API and SQLite persistence.</p><div class="tech-tags"><span>React</span><span>Node.js</span><span>SQLite</span></div><a href="https://github.com/Vaishnavi14-html/SystemX-CRM" target="_blank" rel="noopener noreferrer">View repository <i class="fa-solid fa-arrow-up-right-from-square"></i></a></article></div>
+          <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-index">06</div><h3>BoujeeBox</h3><p>Fashion and lifestyle storefront with a PHP/MySQL order-request workflow.</p><div class="tech-tags"><span>HTML</span><span>PHP</span><span>MySQL</span></div><a href="https://github.com/Vaishnavi14-html/BoujeeBox" target="_blank" rel="noopener noreferrer">View repository <i class="fa-solid fa-arrow-up-right-from-square"></i></a></article></div>
+          <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-index">07</div><h3>Hotel Management</h3><p>Hotel website with PHP booking requests and MySQL data storage.</p><div class="tech-tags"><span>Bootstrap</span><span>PHP</span><span>MySQL</span></div><a href="https://github.com/Vaishnavi14-html/Hotel-management-System-" target="_blank" rel="noopener noreferrer">View repository <i class="fa-solid fa-arrow-up-right-from-square"></i></a></article></div>
+          <div class="col-md-6 col-lg-4"><article class="project-card"><div class="project-index">08</div><h3>Metapherine</h3><p>Corporate website with a PHP/MySQL contact enquiry workflow.</p><div class="tech-tags"><span>Bootstrap</span><span>PHP</span><span>MySQL</span></div><a href="https://github.com/Vaishnavi14-html/Metapherine" target="_blank" rel="noopener noreferrer">View repository <i class="fa-solid fa-arrow-up-right-from-square"></i></a></article></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-space" id="contact">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <p class="eyebrow">04 / CONTACT</p>
+            <h2>Have a project, opportunity or idea?</h2>
+            <p>I'm open to connecting about software development, cloud engineering, testing and learning opportunities.</p>
+          </div>
+          <div class="col-lg-5">
+            <div class="contact-links">
+              <a href="mailto:vaishnavijb2020@gmail.com"><i class="fa-regular fa-envelope"></i> Email</a>
+              <a href="https://www.linkedin.com/in/vaishnavi-bramhankar-03493632b/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+              <a href="https://github.com/Vaishnavi14-html" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <span>© <span id="current-year">2026</span> Vaishnavi Bramhankar</span>
+      <span>Designed and built with HTML, CSS, JavaScript & Bootstrap.</span>
     </div>
-  </section>
-
-  <footer>
-    <p>© 2025 Vaishnavi Bramhankar </p>
   </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
